@@ -7015,7 +7015,7 @@
       "type": "TOKEN",
       "content": {
         "type": "PATTERN",
-        "value": "%[^\\n]*"
+        "value": "%[^\\n]*\\n"
       }
     }
   },
@@ -7082,9 +7082,7 @@
       "_macro_body_expr"
     ]
   ],
-  "precedences": [
-
-  ],
+  "precedences": [],
   "externals": [
     {
       "type": "SYMBOL",
